@@ -32,7 +32,11 @@
 
 [Контрольные суммы SHA-256 / Release checksums](https://github.com/mostsun777/mults-sigi-releases/releases/tag/public-2026-12-29)
 
-▶ **[Play Moon Grove in your browser (EN/RU)](https://playgama.ai/play/rrolnmrani5hzg)**
+▶ **[Play Moon Grove 1.0.3 in your browser (EN/RU)](https://playgama.ai/play/rrolnmrani5hzg)**
+
+Обновление браузерной версии от 29.12.2026: начальная загрузка в тесте Playgama уменьшилась с 65 до 24 МБ (−63%), исходная графика, звук и сохранения сохранены. Версия доступна в квалификационном раунде Playgama; Android и Windows-файлы выше не менялись.
+
+Browser update, 29 Dec 2026: Playgama QA measured an initial download of 24 MB instead of 65 MB (63% smaller). Original artwork, audio and save compatibility are preserved. The browser build is live in qualification; no installation required. The Android and Windows downloads remain unchanged and use Russian-language builds.
 
 ## Установка / Installation
 
