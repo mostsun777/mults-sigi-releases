@@ -14,6 +14,24 @@
 | [Тайны славян: Путь ведуна / Secrets of the Slavs](https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-slav.html) | 5 глав, 20 персонажей, 20 испытаний по славянским поверьям / A folklore puzzle adventure | Android 8+, интерфейс RU |
 | [Лунная чаща: Последняя нить / Moon Grove: Last Thread](https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-moongrove.html) | Четыре истории, загадки, духи и разные исходы / Four atmospheric folklore stories | Android / Windows (RU); browser (RU/EN) |
 
+## Кадры из демонстраций / Preview stills
+
+Кадры из ранее опубликованных демонстрационных роликов; данные в калькуляторе демонстрационные. / Stills from published demonstration videos, not new screenshots or a new build.
+
+<p>
+  <a href="https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-master3d.html"><img src="preview-master3d.png" width="220" alt="3D Master calculator demo"></a>
+  <a href="https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-slav.html"><img src="preview-tainy-slavyan.png" width="220" alt="Secrets of the Slavs puzzle demo"></a>
+  <a href="https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-moongrove.html"><img src="preview-moon-grove.png" width="220" alt="Moon Grove trailer with gameplay"></a>
+</p>
+
+## Скачать / Download
+
+- [3D-Мастер 1.0 — APK](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/Master3D-1.0.apk)
+- [Тайны славян 1.0 — APK](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/TainySlavyan-1.0.apk)
+- Лунная чаща 1.0: [Android APK](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/Moontrail-Android.apk) · [Windows ZIP](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/Moontrail-Win64.zip)
+
+[Контрольные суммы SHA-256 / Release checksums](https://github.com/mostsun777/mults-sigi-releases/releases/tag/public-2026-12-29)
+
 ▶ **[Play Moon Grove in your browser (EN/RU)](https://playgama.ai/play/rrolnmrani5hzg)**
 
 ## Установка / Installation
