@@ -13,6 +13,7 @@
 | [3D-Мастер / 3D Master](https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-master3d.html) | Расчёт стоимости FDM/FFF-печати, материалов, времени и электричества / Printing cost calculator | Android 8+, интерфейс RU |
 | [Тайны славян: Путь ведуна / Secrets of the Slavs](https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-slav.html) | 5 глав, 20 персонажей, 20 испытаний по славянским поверьям / A folklore puzzle adventure | Android 8+, интерфейс RU |
 | [Лунная чаща: Последняя нить / Moon Grove: Last Thread](https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-moongrove.html) | Четыре истории, загадки, духи и разные исходы / Four atmospheric folklore stories | Android / Windows (RU); browser (RU/EN) |
+| [Мастерская Pro / Workshop Pro](https://mults-sigi-apps--mostsun7771993.sourcecraft.site/app-workshop-pro.html) | Бесплатный офлайн-планировщик раскроя листов (2D) и профилей (1D) / Free offline sheet and profile cutting planner | Windows x64, beta, RU |
 
 ## Кадры из демонстраций / Preview stills
 
@@ -29,8 +30,9 @@
 - [3D-Мастер 1.0 — APK](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/Master3D-1.0.apk)
 - [Тайны славян 1.0 — APK](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/TainySlavyan-1.0.apk)
 - Лунная чаща 1.0: [Android APK](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/Moontrail-Android.apk) · [Windows ZIP](https://github.com/mostsun777/mults-sigi-releases/releases/download/public-2026-12-29/Moontrail-Win64.zip)
+- **Мастерская Pro 0.2.0 beta / Workshop Pro:** [Windows x64 ZIP](https://github.com/mostsun777/mults-sigi-releases/releases/download/workshop-pro-v0.2.0-beta/WorkshopPro-v0.2.0-Windows-x64-release-candidate.zip) · [Описание релиза и SHA-256 / Release notes and checksum](https://github.com/mostsun777/mults-sigi-releases/releases/tag/workshop-pro-v0.2.0-beta). Бесплатная бета, без регистрации и рекламы / Free beta, no accounts or ads.
 
-[Контрольные суммы SHA-256 / Release checksums](https://github.com/mostsun777/mults-sigi-releases/releases/tag/public-2026-12-29)
+[Контрольные суммы релиза от 29.12.2026 / 29 Dec 2026 release checksums](https://github.com/mostsun777/mults-sigi-releases/releases/tag/public-2026-12-29)
 
 ▶ **[Play Moon Grove 1.0.3 in your browser (EN/RU)](https://playgama.ai/play/rrolnmrani5hzg)**
 
@@ -40,9 +42,9 @@ Browser update, 29 Dec 2026: Playgama QA measured an initial download of 24 MB i
 
 ## Установка / Installation
 
-Открывайте раздел [Releases](https://github.com/mostsun777/mults-sigi-releases/releases), выбирайте нужный продукт и файл в **Assets**. Для Android — APK, для Windows — ZIP. APK устанавливайте только из доверенного официального источника; перед обновлением сделайте резервную копию данных, если она доступна. Windows ZIP распакуйте целиком и запустите Moontrail.exe; оставьте DLL рядом. Браузерная версия не требует установки.
+Открывайте раздел [Releases](https://github.com/mostsun777/mults-sigi-releases/releases), выбирайте нужный продукт и файл в **Assets**. Для Android — APK, для Windows — ZIP. APK устанавливайте только из доверенного официального источника; перед обновлением сделайте резервную копию данных, если она доступна. Для Windows распакуйте ZIP целиком. Только для «Лунной чащи» запускайте Moontrail.exe (оставьте DLL рядом). Для «Мастерской Pro» запускайте «Мастерская-Pro.exe»: приложение откроется в локальном браузере. Сборка «Мастерской Pro» не подписана; не отключайте защиту ОС. Браузерная версия «Лунной чащи» не требует установки.
 
-Choose the product and asset in [Releases](https://github.com/mostsun777/mults-sigi-releases/releases). Android builds use APK files; Windows uses a ZIP archive. Keep Play Protect enabled and use the official signed file. Extract the entire Windows archive before launching Moontrail.exe. The Android apps are currently in Russian; Moon Grove's browser edition supports English and Russian.
+Choose the product and asset in [Releases](https://github.com/mostsun777/mults-sigi-releases/releases). Android builds use APK files; Windows uses a ZIP archive. For Android, keep Play Protect enabled and use the official signed file. Extract the entire Windows archive. Moontrail.exe is for Moon Grove only (keep its DLLs alongside it). For Workshop Pro, launch Мастерская-Pro.exe; it opens the local browser. The Workshop Pro beta is unsigned; do not disable OS protection. The Android apps are currently in Russian; Moon Grove's browser edition supports English and Russian.
 
 ## Обратная связь / Feedback
 
